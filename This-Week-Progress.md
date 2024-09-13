@@ -13,7 +13,7 @@
 
 ## Developing the code for lane detection
 
-
+![Steps image](https://github.com/Ishdew/Real-time-road-lane-detection-system/blob/main/Steps.png)
 
 
 
@@ -33,6 +33,7 @@ After converting the image into HSV color space, it's time to detect only the co
     edges = cv2.Canny(mask, 50, 100) 
     cv2.imshow("edges",edges)
     return edges<code/>
+
 
 
 
